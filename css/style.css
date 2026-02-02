@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    border: 1px solid pink;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(165, 233, 233);
+}
+
+header, footer {
+    background-color: rgb(121, 196, 196);
+    color: rgb(26, 69, 69);
+    padding: 5px;
+}
+
+.nav-links {
+    display: flex;
+    padding: 0;
+    flex-wrap: nowrap;
+}
+
+ul{
+    display: flex;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+li {
+    list-style-type: none;
+    flex: 1 1 10rem;
+    text-align: center;
+}
+
+li a {
+    color: rgb(26, 69, 69);
+    text-decoration: none;
+    border: none;
+}
+
+img {
+    width: 100%;
+}
+
+.hero-section,
+.gallery-section {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.hamburger-icon {
+    width: 1rem;
+    display: none;
+}
+
+.mobile-header,
+.hamburger {
+    display: none;
+}
+
+
+@media all and (max-width: 320px) {
+
+.intro-paragraph2,
+.secondary-image {
+    display: none;
+}
+
+.nav-links {
+    display: none;
+}
+
+.hamburger-icon {
+    display: block;
+    align-items: center;
+}
+
+.mobileHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header {
+  flex-direction: column;
+  padding: 20px;
+    align-items: center;
+}
+
+}
+
+@media all and (max-width: 768px) {
+
+}
